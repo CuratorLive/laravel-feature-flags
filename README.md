@@ -1,3 +1,7 @@
+> **Curator fork.** Forked from JustSteveKing/laravel-feature-flags at 1.4.0, which its author has frozen. The only
+> code-level change is in `composer.json`: the `illuminate/support` constraint also accepts Laravel 12 and 13
+> (released here as 1.4.1). `src/`, `config/` and `database/` are unchanged from upstream.
+
 # Laravel Feature Flags
 
 [![Software License][ico-license]](LICENSE.md)
